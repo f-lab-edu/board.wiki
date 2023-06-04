@@ -1,4 +1,5 @@
 ## ☑️ 공통
+- [Home](https://github.com/f-lab-edu/board/wiki)
 - [작업 매뉴얼](https://github.com/f-lab-edu/board/wiki/%EC%9E%91%EC%97%85-%EB%A7%A4%EB%89%B4%EC%96%BC)
 
 ## 🛠 tech기록
