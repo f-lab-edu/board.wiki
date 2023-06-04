@@ -60,6 +60,10 @@ private boolean isInvalidType(MethodParameter parameter, Object principal) {
 ---
 
 ### 그렇다면 비로그인 사용자의 principal 객체는 무슨 값을 가질까?
+
+![image](https://github.com/f-lab-edu/board/assets/48192141/bd0ca665-cd70-49c5-9726-d5dc679b2c6d)
+> 참고 : [스프링 시큐리티 기본 API및 Filter 이해](https://catsbi.oopy.io/c0a4f395-24b2-44e5-8eeb-275d19e2a536)
+
 - 비로그인 사용자의 경우 `AnonymousAuthenticationFilter`를 통과하면서 String 타입의 "anonymousUser" 라는 값을 가진 인증객체를 생성하게된다.
 - AnonymousAuthenticationFilter 클래스
 ```java
