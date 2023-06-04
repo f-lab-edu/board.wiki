@@ -1,4 +1,4 @@
-![board-logo.jpg](https://github.com/f-lab-edu/board/blob/master/src/main/resources/img/board-logo.jpg)
+![board-logo.jpg](https://github.com/f-lab-edu/board/blob/master/src/main/resources/img/board-logo.jpg){: width="400"}
 
 ### 프로젝트 동안 경험한 부분들
 
