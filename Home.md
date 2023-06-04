@@ -19,7 +19,7 @@
 </br>
 
 
-## 기술스택
+## 기술 스택
 • Java 17 버전으로 개발했습니다.
 
 • **Springboot** 로 웹 어플리케이션 서버를 구축했습니다.
@@ -32,8 +32,15 @@
 
 </br>
 
+## ERD생성
+<img width="50%" src="https://file.notion.so/f/s/4714babb-9dad-4192-a811-4d845d098cc5/Untitled.png?id=cb138aa4-bff7-4ca6-b147-e77d1a845163&table=block&spaceId=3407e20f-6303-4c5e-9095-d23b3e2fb726&expirationTimestamp=1685982754262&signature=W8Q6YxCDpC51QZfltVz8vxEAjDTPR1toQJXbpa90K-4&downloadName=Untitled.png"/>
 
-## 멤버소개
+## 엔티티 관계도
+<img width="50%" src="https://file.notion.so/f/s/9783e65e-933d-4ba2-b7d5-acaa77755553/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-02-23_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.45.07.png?id=2690cfdf-6274-4caa-b95d-d398886cc296&table=block&spaceId=3407e20f-6303-4c5e-9095-d23b3e2fb726&expirationTimestamp=1685982842175&signature=BMWq-VItMQGKVuyARTrEZ7xBZG1sR0V6tT5_ojpVVLQ&downloadName=%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA+2023-02-23+%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE+9.45.07.png"/>
+
+</br>
+
+## 멤버 소개
 
 | 김영화 | 허정화 |
 | :-: |  :-: |
