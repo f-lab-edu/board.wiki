@@ -278,4 +278,36 @@ Thread[task-2,5,main]
 
 ---
 
-출처 : https://www.inflearn.com/course/spring-framework_core
+참고 : [백기선 - 스프링 프레임워크 핵심 기술](https://www.inflearn.com/course/spring-framework_core)
+
+
+## 트랜잭션 분리
+```java
+package com.smart.mail.event;
+
+import com.smart.mail.service.MailService;
+import org.springframework.scheduling.annotation.Async;
+import org.springframework.stereotype.Component;
+import org.springframework.transaction.annotation.Propagation;
+import org.springframework.transaction.annotation.Transactional;
+import org.springframework.transaction.event.TransactionalEventListener;
+
+@Component
+public class MailEventHandler{
+
+  private final MailService mailService;
+
+  public MailEventHandler(MailService mailService) {
+    this.mailService = mailService;
+  }
+
+  // 회원가입 트랜잭션과 분리하기 위해 Transaction을 새로 만들어줌.
+  @Transactional(propagation = Propagation.REQUIRES_NEW)
+  @TransactionalEventListener
+  @Async
+  public void eventHandle(MailAuthEvent event) {
+    mailService.sendAuthMail(event.getEmail(), event.getAuthCode());
+  }
+}
+```
+참고 : [이벤트 기반, 서비스간 강결합 문제 해결하기 - ApplicationEventPublisher](https://velog.io/@znftm97/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B8%B0%EB%B0%98-%EC%84%9C%EB%B9%84%EC%8A%A4%EA%B0%84-%EA%B0%95%EA%B2%B0%ED%95%A9-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-ApplicationEventPublisher)
