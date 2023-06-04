@@ -1,6 +1,6 @@
 <img width="80%" src="https://github.com/f-lab-edu/board/blob/master/src/main/resources/img/board-logo.jpg"/>
 
-### 프로젝트 동안 경험한 부분들
+## 프로젝트 동안 경험한 부분들
 
 ---
 
@@ -20,7 +20,7 @@
 
 </br>
 
-### 기술스택
+## 기술스택
 
 ---
 
@@ -30,7 +30,7 @@
 
 </br>
 
-### 멤버소개
+## 멤버소개
 
 ---
 | 김영화 | 허정화 |
