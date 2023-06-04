@@ -18,14 +18,7 @@
     - 게시판 기능을 통해 사용자들이 게시물을 작성하고 조회할 수 있도록 하였습니다.
     - 회원가입 기능을 통해 사용자의 계정을 생성하고 인증을 처리하였습니다.
 
-### 멤버소개
-
----
-| 김영화 | 허정화 |
-| :-: |  :-: |
-| <img src="https://avatars.githubusercontent.com/u/74589038?v=4" alt="김영화" width="150">  | <img src="https://avatars.githubusercontent.com/u/48192141?v=4" alt="허정화" width="150">    |
-| [김영화(김영화)](https://github.com/haileykim2014)   | [허정화(허정화)](https://github.com/hoa0217)     |
-
+</br>
 ### 기술스택
 
 ---
@@ -33,3 +26,12 @@
 • **Springboot** 로 웹 어플리케이션 서버를 구축했어요.
 
 • 데이터 베이스는 **MySQL**을 사용했어요.
+
+</br>
+### 멤버소개
+
+---
+| 김영화 | 허정화 |
+| :-: |  :-: |
+| <img src="https://avatars.githubusercontent.com/u/74589038?v=4" alt="김영화" width="150">  | <img src="https://avatars.githubusercontent.com/u/48192141?v=4" alt="허정화" width="150">    |
+| [김영화(김영화)](https://github.com/haileykim2014)   | [허정화(허정화)](https://github.com/hoa0217)     |
