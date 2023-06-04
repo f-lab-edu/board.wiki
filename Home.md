@@ -1,4 +1,4 @@
-![board-logo.jpg](https://github.com/f-lab-edu/board/blob/master/src/main/resources/img/board-logo.jpg){: width="400"}
+![board-logo.jpg](https://github.com/f-lab-edu/board/blob/master/src/main/resources/img/board-logo.jpg){: width="300"}
 
 ### 프로젝트 동안 경험한 부분들
 
@@ -28,10 +28,6 @@
 ### 기술스택
 
 ---
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4b064793-534d-4c77-85bd-3eb3cc7a3030/Untitled.png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1b4135f8-9bbb-4ca7-8e0a-209b6233beb0/Untitled.png)
 
 • **Springboot** 로 웹 어플리케이션 서버를 구축했어요.
 
