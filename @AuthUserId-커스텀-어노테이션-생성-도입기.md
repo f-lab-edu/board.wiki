@@ -1,7 +1,7 @@
 ### 로그인 유무 확인을 위해 CustomUserDetails (시큐리티 UserDetails 클래스) 자체를 인자로 받는게 올바른 선택일까?
 
 - 비로그인 시 `@AuthenticationPrincipal CustomUserDetails userDetails`는 인자에 null값이 들어온다.
-- 때문에 `getUserId` 호출 시 null Point Exception이 발생하므로 로그인 유무 판단을 위해 분기처리가 컨트롤러든 서비스든 필요해졌다.
+- 때문에 `userDetails.getUserId()` 호출 시 null Point Exception이 발생하므로 로그인 유무 판단을 위해 분기처리가 컨트롤러든 서비스든 필요해졌다.
 - 또한 Id값만 필요함에도 불구하고, 파라미터로 계속 **UserDetails** 객체 전체를 받아와야하는 비효율성 및 코드중복이 존재하게 된다.
 - 아래 코드는 본인이 작성한 글일 경우 조회수를 올리지 않기 위해 작성한 내용이다.
 #### 컨트롤러
