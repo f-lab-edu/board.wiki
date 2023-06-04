@@ -1,6 +1,6 @@
 <img width="60%" src="https://github.com/f-lab-edu/board/blob/master/src/main/resources/img/board-logo.jpg"/>
 
-## 프로젝트 동안 경험한 부분들
+# 프로젝트 소개
 
 - JUnit을 사용한 단위 테스트 작성
     - 프로젝트에서 JUnit을 활용하여 단위 테스트를 작성하였습니다.
