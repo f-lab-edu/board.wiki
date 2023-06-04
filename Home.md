@@ -1,4 +1,5 @@
 <img width="80%" src="https://github.com/f-lab-edu/board/blob/master/src/main/resources/img/board-logo.jpg"/>
+
 ### 프로젝트 동안 경험한 부분들
 
 ---
