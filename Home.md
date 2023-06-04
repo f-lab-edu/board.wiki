@@ -28,7 +28,12 @@
 
 | 김영화  | 허정화 |
 | ------------- | ------------- |
-| [김영화](hhttps://github.com/haileykim2014)|[허정화](https://github.com/hoa0217) |
+| [김영화(김영화)](hhttps://github.com/haileykim2014)|[허정화(허정화)](https://github.com/hoa0217) |
+
+| 김영화 | 허정화 |
+| :---        |          ---: |
+| <img src="https://avatars.githubusercontent.com/u/74589038?v=4" alt="김영화" width="150">  | <img src="https://avatars.githubusercontent.com/u/48192141?v=4" alt="허정화" width="150">    |
+| [김영화(김영화)](hhttps://github.com/haileykim2014)   | [허정화(허정화)](https://github.com/hoa0217)     |
 
 ### 기술스택
 
