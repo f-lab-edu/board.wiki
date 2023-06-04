@@ -34,19 +34,16 @@ public class MailEvent extends ApplicationEvent {
 ### 이벤트 발생 시키는 방법
 
 > ApplicationContext 가 발생시키는 방법을 가지고 있다.
-> 
+ 
 
 ```java
 ApplicationContext extends ApplicationEventPublisher
-```
 
-```java
 @FunctionalInterface
 public interface ApplicationEventPublisher {
 	default void publishEvent(ApplicationEvent event) {
 		publishEvent((Object) event);
 	}
-...
 }
 ```
 
@@ -100,8 +97,7 @@ public class MailEventHandler implements ApplicationListener<MailEvent> {
 }
 ```
 
-> 스프링 컨테이너를 띄우면 이벤트가 발생한다.
-> 
+> 스프링 컨테이너를 띄우면 이벤트가 발생한다. 
 
 ---
 
@@ -133,7 +129,7 @@ public class MailEvent {
 }
 ```
 
-1. 애노테이션만 들어가있는 이벤트 핸들러
+2. 애노테이션만 들어가있는 이벤트 핸들러
 
 ```java
 package com.smart.mail.domain;
@@ -157,7 +153,7 @@ public class MailEventHandler{
 
 `@Order`애노테이션을 사용하여 이벤트 우선순위를 설정함
 
-```java
+```bash
 Thread[main,5,main]
 이벤트를 받았다. data에게 메일을 전송하자.
 Thread[main,5,main]
@@ -281,19 +277,32 @@ Thread[task-2,5,main]
 참고 : [백기선 - 스프링 프레임워크 핵심 기술](https://www.inflearn.com/course/spring-framework_core)
 
 
-### 트랜잭션 분리
-- 회원가입시 User를 테이블에 저장하는 트랜잭션과 메일발송에 대한 트랜잭션을 분리함으로써 회원가입 버튼을 누른 사용자는 메일발송이 끝날 때 까지 응답을 기다리지 않아도 된다.
+### 트랜잭션 및 스레드 분리
+- 회원가입시 User를 테이블에 저장하는 트랜잭션과 메일발송에 대한 트랜잭션 및 스레드를 분리함으로써 회원가입 버튼을 누른 사용자는 메일발송이 끝날 때 까지 응답을 기다리지 않아도 된다.
 
 ```java
-package com.smart.mail.event;
+@Service
+public class UserService {
 
-import com.smart.mail.service.MailService;
-import org.springframework.scheduling.annotation.Async;
-import org.springframework.stereotype.Component;
-import org.springframework.transaction.annotation.Propagation;
-import org.springframework.transaction.annotation.Transactional;
-import org.springframework.transaction.event.TransactionalEventListener;
+  private final ApplicationEventPublisher eventPublisher;
+...
 
+  @Transactional
+  public Long join(UserSaveDto saveDto) {
+    checkDuplicateEmail(saveDto.getEmail());
+    checkDuplicateNickname(saveDto.getNickname());
+
+    User user = saveDto.toEntity();
+    String authCode = getAuthCode();
+    userRepository.save(user);
+
+    eventPublisher.publishEvent(new MailAuthEvent(user.getEmail(), authCode)); // 이벤트 호출
+    return user.getUserId();
+  }
+...
+}
+```
+```java
 @Component
 public class MailEventHandler{
 
@@ -306,6 +315,7 @@ public class MailEventHandler{
   // 회원가입 트랜잭션과 분리하기 위해 Transaction을 새로 만들어줌.
   @Transactional(propagation = Propagation.REQUIRES_NEW)
   @TransactionalEventListener
+  // 성능을 위해 비동기로 처리한다(회원가입 스레드와 메일전송 스레드 분리)
   @Async
   public void eventHandle(MailAuthEvent event) {
     mailService.sendAuthMail(event.getEmail(), event.getAuthCode());
