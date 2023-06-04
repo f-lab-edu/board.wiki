@@ -28,7 +28,6 @@
 
 ## 멤버소개
 
----
 | 김영화 | 허정화 |
 | :-: |  :-: |
 | <img src="https://avatars.githubusercontent.com/u/74589038?v=4" alt="김영화" width="150">  | <img src="https://avatars.githubusercontent.com/u/48192141?v=4" alt="허정화" width="150">    |
