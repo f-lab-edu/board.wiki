@@ -281,7 +281,7 @@ Thread[task-2,5,main]
 참고 : [백기선 - 스프링 프레임워크 핵심 기술](https://www.inflearn.com/course/spring-framework_core)
 
 
-## 트랜잭션 분리
+### 트랜잭션 분리
 ```java
 package com.smart.mail.event;
 
